@@ -8,6 +8,16 @@ import GuestRoute from "@/components/common/GuestRoute"
 import AuthPage from "../pages/Auth/AuthPage"
 import ForgotPassword from "../pages/Auth/ForgotPassword"
 import ResetPassword from "@/pages/Auth/ResetPassword"
+import InvestorDashboard from "@/pages/Dashboard/Investor/Dashboard"
+import InvestmentDiscovery from "@/pages/Investor/InvestmentDiscovery"
+import PropertyAnalyzer from "@/pages/Investor/PropertyAnalyzer"
+import Portfolio from "@/pages/Investor/Portfolio"
+import MarketAnalytics from "@/pages/Investor/MarketAnalytics"
+import Watchlist from "@/pages/Investor/Watchlist"
+import CompareInvestments from "@/pages/Investor/CompareInvestments"
+import InvestmentOffers from "@/pages/Investor/InvestmentOffers"
+import InvestmentProfile from "@/pages/Investor/InvestmentProfile"
+import InvestorReports from "@/pages/Investor/InvestorReports"
 
 const PropertyList = lazy(() => import("../pages/Properties/PropertyList"))
 const PropertyDetail = lazy(() => import("../pages/Properties/PropertyDetail"))
@@ -240,6 +250,26 @@ export const router = createBrowserRouter([
           { path: "schedule", Component: SchedulePage },
           { path: "deal-losses", Component: AgentDealLosses },
           { path: "properties/:id/edit", Component: AddProperty, errorElement: <div>Error loading property</div>, },
+        ],
+      },
+      {
+        path: "investor",
+        element: (
+          <ProtectedRoute allowedRoles={[USER_ROLES.INVESTOR]}>
+            <AdminLayout />
+          </ProtectedRoute>
+        ),
+        children: [
+          { index: true, Component: InvestorDashboard  },
+          { path: "discover", Component: InvestmentDiscovery  },
+          { path: "analyze/:propertyId", Component: PropertyAnalyzer },
+          { path: "portfolio", Component: Portfolio },
+          { path: "market", Component: MarketAnalytics },
+          { path: "watchlist", Component: Watchlist },
+          { path: "compare", Component: CompareInvestments },
+          { path: "offers", Component: InvestmentOffers },
+          { path: "profile", Component: InvestmentProfile },
+          { path: "reports", Component: InvestorReports },          
         ],
       },
       {
