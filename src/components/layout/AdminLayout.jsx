@@ -87,9 +87,11 @@ const AdminLayout = () => {
             </div>
 
             <nav className="space-y-2">
-              {sidebarItems.map((item) => {
+              {sidebarItems.map((item, index) => {
                 const Icon = item.icon
-                const isActive = location.pathname === item.path
+                const targetPath = item.path || item.to || "#"
+                const itemKey = item.path || item.to || item.label || index
+                const isActive = location.pathname === targetPath
                 const className = item.disabled
                   ? "flex cursor-not-allowed items-center space-x-3 rounded-lg px-3 py-2 text-muted-foreground/60"
                   : `flex items-center space-x-3 px-3 py-2 rounded-lg transition-colors ${isActive
@@ -99,9 +101,9 @@ const AdminLayout = () => {
 
                 const content = (
                   <>
-                    <Icon className="h-4 w-4" />
+                    {Icon && typeof Icon !== "string" && <Icon className="h-4 w-4" />}
                     <span className="text-sm font-medium">{item.label}</span>
-                    {user.role_id === 1 && item.path === "/dashboard/beta-feedback" && newFeedbackCount > 0 && (
+                    {user.role_id === 1 && targetPath === "/dashboard/beta-feedback" && newFeedbackCount > 0 && (
                       <Badge className="ml-auto bg-primary text-primary-foreground">
                         {newFeedbackCount}
                       </Badge>
@@ -110,13 +112,13 @@ const AdminLayout = () => {
                 )
 
                 return item.disabled ? (
-                  <span key={item.path} className={className} title="Still working on it">
+                  <span key={itemKey} className={className} title="Still working on it">
                     {content}
                   </span>
                 ) : (
                   <Link
-                    key={item.path}
-                    to={item.path}
+                    key={itemKey}
+                    to={targetPath}
                     onClick={() => setIsSidebarOpen(false)}
                     className={className}
                   >

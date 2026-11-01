@@ -21,6 +21,11 @@ import {
   Activity,
   XCircle,
   Bug,
+  Eye,
+  GitCompare,
+  FileSignature,
+  UserCog,
+  Building2,
 } from "lucide-react";
 
 export const sidebars = {
@@ -146,19 +151,19 @@ export const sidebars = {
   ],
 
   investor: [
-    { label: "Dashboard", icon: "LayoutDashboard", to: "/investor/dashboard", disabled: true},
-    { label: "Discover", icon: "Search", to: "/investor/discover" },
-    { label: "My Portfolio", icon: "Briefcase", to: "/investor/portfolio", disabled: true, },
-    { label: "Market Insights", icon: "TrendingUp", to: "/investor/market", disabled: true, },
-    { label: "Watchlist", icon: "Eye", to: "/investor/watchlist", disabled: true, },
-    { label: "Compare", icon: "GitCompare", to: "/investor/compare", disabled: true, },
-    { label: "Offers & Deals", icon: "FileSignature", to: "/investor/offers", disabled: true, },
-    { label: "Reports", icon: "BarChart3", to: "/investor/reports", disabled: true, },
-    { label: "Investment Profile", icon: "UserCog", to: "/investor/profile", disabled: true, },
+    { label: "Dashboard", icon: LayoutDashboard, path: "/investor", to: "/investor" },
+    { label: "Discover", icon: Search, path: "/investor/discover", to: "/investor/discover" },
+    { label: "My Portfolio", icon: Briefcase, path: "/investor/portfolio", to: "/investor/portfolio" },
+    { label: "Market Insights", icon: TrendingUp, path: "/investor/market", to: "/investor/market" },
+    { label: "Watchlist", icon: Eye, path: "/investor/watchlist", to: "/investor/watchlist" },
+    { label: "Compare", icon: GitCompare, path: "/investor/compare", to: "/investor/compare" },
+    { label: "Offers & Deals", icon: FileSignature, path: "/investor/offers", to: "/investor/offers" },
+    { label: "Reports", icon: BarChart3, path: "/investor/reports", to: "/investor/reports" },
+    { label: "Investment Profile", icon: UserCog, path: "/investor/profile", to: "/investor/profile" },
     // Shared
-    { label: "Browse Properties", icon: "Building2", to: "/properties", disabled: true, },
-    { label: "Favorites", icon: "Heart", to: "/favorites", disabled: true, },
-    { label: "Messages", icon: "MessageSquare", to: "/inquiries", disabled: true, },
+    { label: "Browse Properties", icon: Building2, path: "/properties", to: "/properties" },
+    { label: "Favorites", icon: Heart, path: "/favorites", to: "/favorites" },
+    { label: "Messages", icon: MessageSquare, path: "/inquiries", to: "/inquiries" },
   ],
   renter: [
     {

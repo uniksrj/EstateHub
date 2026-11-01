@@ -261,6 +261,7 @@ export const router = createBrowserRouter([
         ),
         children: [
           { index: true, Component: InvestorDashboard  },
+          { path: "dashboard", Component: InvestorDashboard },
           { path: "discover", Component: InvestmentDiscovery  },
           { path: "analyze/:propertyId", Component: PropertyAnalyzer },
           { path: "portfolio", Component: Portfolio },
