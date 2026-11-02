@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Wallet, TrendingUp, Home, PiggyBank, Percent, Eye } from 'lucide-react';
-import { investorService } from '../../services/investorService';
+import { investorService } from '@/services/api';
 import { KPICard } from '../../components/investor/primitives';
-import { PortfolioAllocationChart } from '../../components/investor/charts';
+import { PortfolioAllocationChart } from '@/components/charts/invester/charts';
 import { formatINR, formatPercent } from '../../utils/formatCurrency';
 
 export default function InvestorDashboard() {

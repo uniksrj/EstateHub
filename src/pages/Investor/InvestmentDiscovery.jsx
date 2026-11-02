@@ -6,6 +6,7 @@ import { investorService } from '@/services/api';
 import { WatchlistButton } from '@/components/investor/WatchlistButton';
 import { CapRateBadge } from '@/components/investor/CapRateBadge';
 import { YieldBadge } from '@/components/investor/YieldBadge';
+import { InvestmentScoreMeter } from '@/components/investor/InvestmentScoreMeter';
 
 export default function InvestmentDiscovery() {
   const [items, setItems] = useState([]);

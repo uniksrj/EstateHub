@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { investorService } from '@/services/api';
-import { RentalYieldHeatmap } from '@/components/charts/invester/charts';
+import { RentalYieldHeatmap, MarketTrendChart } from '@/components/charts/invester/charts';
 
 export default function MarketAnalytics() {
   const [top, setTop] = useState([]);

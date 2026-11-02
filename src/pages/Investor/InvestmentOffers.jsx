@@ -9,8 +9,8 @@ export default function InvestmentOffers() {
 
   useEffect(() => {
     // Reuses the existing offers endpoint you already built for Buyer
-    api.get('/user/my-offers')
-      .then(r => setOffers(r.data?.data ?? r.data ?? []))
+    api.get('/api/buyer/offers')
+      .then(r => setOffers(r.data?.offers ?? r.data?.data ?? r.data ?? []))
       .finally(() => setLoading(false));
   }, []);
 

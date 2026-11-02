@@ -6,6 +6,7 @@ import { WatchlistButton } from '@/components/investor/WatchlistButton';
 import { KPICard } from '@/components/investor/primitives';
 import { CapRateBadge } from '@/components/investor/CapRateBadge';
 import { YieldBadge } from '@/components/investor/YieldBadge';
+import { InvestmentScoreMeter } from '@/components/investor/InvestmentScoreMeter';
 
 export default function PropertyAnalyzer() {
   const { propertyId } = useParams();

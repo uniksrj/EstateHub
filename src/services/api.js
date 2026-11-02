@@ -276,34 +276,34 @@ export const superAdminAPI = {
 };
 
 export const investorService = {
-  dashboard: () => api.get("/investor/dashboard").then((r) => r.data),
+  dashboard: () => api.get("/api/investor/dashboard").then((r) => r.data),
   discover: (params = {}) =>
-    api.get("/investor/discover", { params }).then((r) => r.data),
+    api.get("/api/investor/discover", { params }).then((r) => r.data),
   analyze: (propertyId, overrides = {}) =>
     api
-      .get(`/investor/analyze/${propertyId}`, { params: overrides })
+      .get(`/api/investor/analyze/${propertyId}`, { params: overrides })
       .then((r) => r.data),
   compare: (propertyIds) =>
     api
-      .post("/investor/compare", { property_ids: propertyIds })
+      .post("/api/investor/compare", { property_ids: propertyIds })
       .then((r) => r.data),
 
-  portfolio: () => api.get("/investor/portfolio").then((r) => r.data),
+  portfolio: () => api.get("/api/investor/portfolio").then((r) => r.data),
   market: (params = {}) =>
-    api.get("/investor/market", { params }).then((r) => r.data),
+    api.get("/api/investor/market", { params }).then((r) => r.data),
 
-  watchlist: () => api.get("/investor/watchlist").then((r) => r.data),
-  addToWatchlist: (p) => api.post("/investor/watchlist", p).then((r) => r.data),
+  watchlist: () => api.get("/api/investor/watchlist").then((r) => r.data),
+  addToWatchlist: (p) => api.post("/api/investor/watchlist", p).then((r) => r.data),
   removeFromWatchlist: (id) =>
-    api.delete(`/investor/watchlist/${id}`).then((r) => r.data),
+    api.delete(`/api/investor/watchlist/${id}`).then((r) => r.data),
 
-  profile: () => api.get("/investor/profile").then((r) => r.data),
-  updateProfile: (p) => api.put("/investor/profile", p).then((r) => r.data),
+  profile: () => api.get("/api/investor/profile").then((r) => r.data),
+  updateProfile: (p) => api.put("/api/investor/profile", p).then((r) => r.data),
 
-  reports: () => api.get("/investor/reports").then((r) => r.data),
+  reports: () => api.get("/api/investor/reports").then((r) => r.data),
   exportReport: (p) =>
     api
-      .post("/investor/reports/export", p, {
+      .post("/api/investor/reports/export", p, {
         responseType: p.format === "csv" ? "blob" : "json",
       })
       .then((r) => r.data),
