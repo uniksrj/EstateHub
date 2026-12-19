@@ -321,6 +321,7 @@ footer .bg-primary { background: var(--white); color: var(--green-deep); }
 .app-loading span { width: 16px; height: 16px; border: 2px solid var(--border); border-top-color: var(--green); border-radius: 50%; animation: site-spinner .7s linear infinite; }
 @keyframes site-spinner { to { transform: rotate(360deg); } }
 .listing-page h1, .property-detail h1 { font-family: var(--font-heading); font-weight: 400; letter-spacing: -.03em; }
+.listing-page h1, .listing-page h1[class] { font-size: clamp(1.75rem, 2.8vw, 2.35rem); line-height: 1.16; letter-spacing: -0.025em; }
 .property-listing-card, [data-slot="card"] { border-color: var(--border); }
 .property-detail .property-gallery { border-radius: 8px !important; }
 .property-detail .property-gallery img, .property-listing-card img, [data-slot="card"] a img { transition: transform var(--motion-emphasis) var(--ease-standard), opacity var(--motion-standard) var(--ease-standard); }
