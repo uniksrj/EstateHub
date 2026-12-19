@@ -7,6 +7,10 @@ import { KPICard } from '@/components/investor/primitives';
 import { CapRateBadge } from '@/components/investor/CapRateBadge';
 import { YieldBadge } from '@/components/investor/YieldBadge';
 import { InvestmentScoreMeter } from '@/components/investor/InvestmentScoreMeter';
+import { CashFlowBreakdown } from '@/components/investor/CashFlowBreakdown';
+import { SensitivityGrid } from '@/components/investor/SensitivityGrid';
+import { ProjectionChart } from '@/components/investor/ProjectionChart';
+import { AmortizationTable } from '@/components/investor/AmortizationTable';
 
 export default function PropertyAnalyzer() {
   const { propertyId } = useParams();

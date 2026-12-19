@@ -1,4 +1,5 @@
 import { investorService } from "@/services/api";
+import { Heart } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
 
