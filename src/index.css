@@ -458,3 +458,27 @@ button.btn-report-issue:hover,
   color: #ffffff !important;
   border-color: #b91c1c !important;
 }
+
+/* Contact page architectural surfaces */
+.contact-hero-grid {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 5%) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 5%) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.contact-dot-bg {
+  background-color: var(--ivory);
+  background-image: radial-gradient(rgb(35 76 61 / 11%) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.contact-dark-surface h1,
+.contact-dark-surface h2,
+.contact-dark-surface h3 {
+  color: #ffffff;
+}
+
+.contact-dark-surface p {
+  color: rgb(255 255 255 / 80%);
+}
