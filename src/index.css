@@ -329,6 +329,11 @@ footer .bg-primary { background: var(--white); color: var(--green-deep); }
 .property-detail > .container > .mb-8.overflow-hidden { border-radius: 8px !important; box-shadow: none !important; }
 .property-detail [class~="rounded-[2rem]"] { border-radius: 7px !important; }
 .property-detail h1 { font-size: var(--type-page); line-height: var(--leading-page); }
+.property-detail-resider { --listing-header-offset: 68px; }
+@media (min-width: 1024px) { .property-detail-resider { --listing-header-offset: 76px; } }
+.property-detail-resider h1, .property-detail-resider h1[class] { font-family: var(--font-display); font-size: clamp(1.65rem, 2.5vw, 2.15rem); font-weight: var(--weight-regular); line-height: 1.18; letter-spacing: -0.02em; }
+.property-detail-resider h2, .property-detail-resider h2[class] { font-family: var(--font-display); font-size: clamp(1.25rem, 1.7vw, 1.5rem); font-weight: var(--weight-regular); line-height: 1.25; letter-spacing: -0.015em; }
+.property-detail-resider .listing-scroll-section { scroll-margin-top: calc(var(--listing-header-offset) + 3.75rem); }
 .dashboard-shell { background: var(--ivory); }
 .dashboard-shell aside { background: var(--white); border-color: var(--border); transition: transform var(--motion-standard) var(--ease-standard); }
 .dashboard-shell aside a { min-height: 42px; border-radius: 5px; }
